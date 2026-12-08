@@ -1,0 +1,59 @@
+ <!DOCTYPE html>
+
+ <html lang="en">  <head>   
+       <meta charset="UTF-8">  
+          <meta name="viewport" content="width=device-width, initial-scale=1.0">   
+            <title>Email & Password Checker\</title>    
+             <link rel="stylesheet" href="style.css">
+             </head> 
+             <body>
+
+```
+<div class="container">
+
+    <h1>Account Validator</h1>
+    <p class="subtitle">Enter your details to continue</p>
+
+    <form id="signupForm">
+
+        <div class="input-group">
+            <label for="email">Email Address</label>
+            <input 
+                type="text" 
+                id="email" 
+                placeholder="Enter your email"
+                required
+                minLength="3"
+                
+            >
+            <small id="emailError">error in email</small>
+            
+        </div>
+
+        <div class="input-group">
+            <label for="password">Password</label>
+            <input 
+                type="password" 
+                id="password" 
+                placeholder="Enter your password"
+                required
+                minLength="6"
+                maxLength="20"
+            >
+            <small id="passwordError"> error in password
+            password should contain 6 alphabrts
+            </small>
+        </div>
+
+        <button type="submit">Validate Account</button>
+
+        <p id="result"> Account validation pending...</p>
+
+    </form>
+
+</div>
+
+<script src="script.js"></script>
+```
+
+\</body> \</html>
